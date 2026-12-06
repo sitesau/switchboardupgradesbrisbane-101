@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1103,
+  "structure": "umbrella",
+  "slug": "switchboardupgradesbrisbane-101",
+  "project": "switchboard-upgrade-brisbane-suburb-guide-1f30ee0c53acf5fc7feb0",
+  "parent_t1_ref": "switchboardupgradesbrisbane-150",
+  "node_role": "feeder",
+  "money_target": "switchboardupgradesbrisbane.au",
+  "primary_kw": "switchboard upgrade brisbane suburb guide",
+  "intended_url": "https://aumedia.neocities.org/switchboard-upgrade-brisbane-suburb-guide-1f30ee0c53acf5fc7feb0/",
+  "tier": "T2",
+  "writeback_nonce": "29684c2ff9085035",
+  "links": [
+    {
+      "target_url": "http://switchboard-upgrade-brisbane-a6dfe6abc4ca79659fadb4b8a639ac5b5b.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "switchboard upgrade brisbane",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
